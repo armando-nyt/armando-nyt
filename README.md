@@ -2,9 +2,6 @@
 
 ---
 
-## Certification
-
-<img src="https://github.com/armando-nyt/armando-nyt/assets/85895085/ce960051-d6f6-4623-9174-1bb79e70d878" width="80px" title="cloud practitioner badge"/>
 
 
 <!--
